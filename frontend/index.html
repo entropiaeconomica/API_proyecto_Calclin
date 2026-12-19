@@ -8,33 +8,13 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <h2>Verificación de Cumplimiento Normativo de Elemento Estructural.</h2>
-<!-- Cajas de entrada -->
-  <div>
-    <label>Elemento:</label>
-    <input type="text" id="elemento" placeholder="Elemento en estudio" />
-    <label>Parámetro:</label>
-    <input type="text" id="parametro" placeholder="Parámetro de interés" />
+  <div class="contenedor">
+    <h2>Haz tu pregunta</h2>
+    <form id="form-pregunta">
+      <textarea id="input-pregunta" rows="3" placeholder="Escribe aquí tu consulta..." required></textarea>
+      <button type="submit" id="btn-enviar">Enviar consulta</button>
+    </form>
+    <div id="caja-respuesta"></div>
   </div>
-  <div>
-    <label>Unidad:</label>
-    <input type="text" id="unidad" placeholder="Unidad de medida" />
-    <label>Valor Diseño:</label>
-    <input type="text" id="valorTrabajo" placeholder="Valor trabajo" />
-    <label>Valor Máximo:</label>
-    <input type="text" id="valorMaximo" placeholder="Valor limite" />
-  </div>
-  <div>
-    <button id="btnGenerar" type="button">Construir Prompt</button>
-  </div>
-<hr />
-
-<!-- Vista previa del prompt construido -->
-<label>Prompt resultante:</label>
-<textarea id="promptFinal" rows="5" cols="50" readonly></textarea>
-<button id="btnEnviarIA" type="button">Enviar a la IA</button>
-
-<!-- Respuesta de la IA -->
-<div id="respuestaIA"></div>
 </body>
 </html>

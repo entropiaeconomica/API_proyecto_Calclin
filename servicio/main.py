@@ -1,9 +1,16 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from langchain_core.output_parsers import StrOutputParser
+from fastapi.middleware.cors import CORSMiddleware
 from logica import procesar_consulta, indexar_corpus, ver_database, agregar_documentos,borrar_documentos
 
 app = FastAPI(title="Proyecto Calclin", version="0.0.1")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 class Consulta(BaseModel):
     pregunta: str
