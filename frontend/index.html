@@ -8,22 +8,33 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <form id="formIA" action="https://tu-backend-o-api.com" method="POST">
-    <div>
-      <label for="tema">Tema principal:</label>
-      <input type="text" id="tema" name="tema" placeholder="Ej. Fotosíntesis" required>
-    </div>
-    <div>
-      <label for="nivel">Nivel de detalle o público:</label>
-      <input type="text" id="nivel" name="nivel" placeholder="Ej. Niños de 10 años" required>
-    </div>
-    <div>
-      <label for="contexto">Pregunta o instrucción extra:</label>
-      <textarea id="contexto" name="contexto" rows="3" placeholder="Ej. Dame 3 ejemplos cotidianos"></textarea>
-    </div>
-    <button type="submit" id="btnEnviar">Preguntar a la IA</button>
-  </form>
-  <h3>Respuesta de la IA:</h3>
-  <div id="respuestaIA">Esperando consulta...</div>
+  <h2>Verificación de Cumplimiento Normativo de Elemento Estructural.</h2>
+<!-- Cajas de entrada -->
+  <div>
+    <label>Elemento:</label>
+    <input type="text" id="elemento" placeholder="Elemento en estudio" />
+    <label>Parámetro:</label>
+    <input type="text" id="parametro" placeholder="Parámetro de interés" />
+  </div>
+  <div>
+    <label>Unidad:</label>
+    <input type="text" id="unidad" placeholder="Unidad de medida" />
+    <label>Valor Diseño:</label>
+    <input type="text" id="valorTrabajo" placeholder="Valor trabajo" />
+    <label>Valor Máximo:</label>
+    <input type="text" id="valorMaximo" placeholder="Valor limite" />
+  </div>
+  <div>
+    <button id="btnGenerar" type="button">Construir Prompt</button>
+  </div>
+<hr />
+
+<!-- Vista previa del prompt construido -->
+<label>Prompt resultante:</label>
+<textarea id="promptFinal" rows="5" cols="50" readonly></textarea>
+<button id="btnEnviarIA" type="button">Enviar a la IA</button>
+
+<!-- Respuesta de la IA -->
+<div id="respuestaIA"></div>
 </body>
 </html>
