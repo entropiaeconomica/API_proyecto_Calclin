@@ -1,0 +1,19 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+.pytest_cache/
+
+# Variables de entorno
+.env
+
+# Bases de datos locales
+*.db
+*.sqlite3
+
+# Logs
+*.log

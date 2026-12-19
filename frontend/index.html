@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Calclin</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <form id="formIA" action="https://tu-backend-o-api.com" method="POST">
+    <div>
+      <label for="tema">Tema principal:</label>
+      <input type="text" id="tema" name="tema" placeholder="Ej. Fotosíntesis" required>
+    </div>
+    <div>
+      <label for="nivel">Nivel de detalle o público:</label>
+      <input type="text" id="nivel" name="nivel" placeholder="Ej. Niños de 10 años" required>
+    </div>
+    <div>
+      <label for="contexto">Pregunta o instrucción extra:</label>
+      <textarea id="contexto" name="contexto" rows="3" placeholder="Ej. Dame 3 ejemplos cotidianos"></textarea>
+    </div>
+    <button type="submit" id="btnEnviar">Preguntar a la IA</button>
+  </form>
+  <h3>Respuesta de la IA:</h3>
+  <div id="respuestaIA">Esperando consulta...</div>
+</body>
+</html>
